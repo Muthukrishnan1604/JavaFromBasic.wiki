@@ -12,6 +12,5 @@
 10. Open the command prompt and then run **java -version** to check java is installed properly or not
 
 
-_Happy Learning_
-
+## 🎉 Happy Learning!
 
